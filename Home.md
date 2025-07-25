@@ -1,4 +1,4 @@
-# 📋 Wiki del Proyecto Eterea Eureka Service
+# 📋 Wiki del Proyecto Eterea Consul Service
 
 Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
